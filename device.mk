@@ -144,8 +144,7 @@ PRODUCT_PACKAGES += \
     init_dev_config_override.rc
 
 PRODUCT_PACKAGES += \
-    use_memfd.rc \
-    zram.rc
+    use_memfd.rc
 
 PRODUCT_PACKAGES += \
     hardware_detect \
