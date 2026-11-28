@@ -90,6 +90,12 @@ PRODUCT_PACKAGES += \
     org.lineageos.device.graphics.vulkan.no_apex \
     org.lineageos.device.graphics.vulkan.swiftshader
 
+PRODUCT_PACKAGES += \
+    android.hardware.vulkan.compute-0.prebuilt.xml \
+    android.hardware.vulkan.level-1.prebuilt.xml \
+    android.hardware.vulkan.version-1_3.prebuilt.xml \
+    android.software.vulkan.deqp.level-latest.prebuilt.xml
+
 ## TODO(b/65201432): Swiftshader needs to create executable memory.
 PRODUCT_REQUIRES_INSECURE_EXECMEM_FOR_SWIFTSHADER := true
 
