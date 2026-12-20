@@ -29,6 +29,10 @@ vendor.tablet2multitouch.device_names=QEMU QEMU USB Tablet,QEMU Virtio Tablet
 # Media
 media.c2.force_rgba8888=true
 
+# Radio
+persist.radio.multisim.config=ssss
+ro.telephony.default_network=33
+
 # Sensors
 vendor.sensors.composite.device_orientation.enabled=true
 vendor.sensors.wait_for_sensors=1
